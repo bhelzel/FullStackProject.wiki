@@ -13,6 +13,7 @@
 | ------------- |:-------------:| -----:|
 | recipe_name     | string | null:false |
 | recipe_type     | string      |   null:false |
+| recipe_description | textarea | null:false |
 | recipe_instructions | textarea | null:false |
 | region_id | integer     |   null:false |
 | ingredients_id | integer | null:false |
