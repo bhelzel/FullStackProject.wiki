@@ -1,3 +1,5 @@
+Yummaly, a Yummly clone, is a website that allows users to create collections of classic Italian recipes from every region of the Country!
+
 ## 1. Hosting on Heroku
 
 ## 2. New account creation, login, and demo user login:
