@@ -14,6 +14,7 @@
 | id | integer | null:false, primary_key |
 | recipe_name     | string | null:false |
 | recipe_type     | string      |   null:false |
+| recipe_region | string | null:false |
 | recipe_directions | string | null:false |
 | recipe_ingredients | textarea | null:false |
 | collection_id | integer   |   foreign_key, null:false |
@@ -29,5 +30,5 @@
 ## Collections
 | columns | datatype | constraints|
 |---------|:---------:|----------:|
-| region_name | string | null:false|
+| collection_name | string | null:false|
 | recipe_id | integer | null:false|
