@@ -1,0 +1,15 @@
+## Backend Routes
+* Profile:
+  1. 'GET' /api/profile/:profileId
+  2. 'POST' /api/profile
+  3. 'PATCH' /api/profile/:profileId/edit
+  4. 'DELETE' /api/profile/:profileId
+* Collections:
+  1. 'GET' /api/profile/:profileId/collection
+  2. 'GET' /api/profile/:profileId/collection/:collectionId
+  3. 'POST' /api/profile/:profileId/collection/
+  4. 'PATCH' /api/profile/:profileId/collection/:collectionId/edit
+  5. 'DELETE' /api/profile/:profileId/collection/:collectionId
+* Recipes:
+  1. 'GET' /api/recipes/
+  2. 'GET' /api/recipes/:recipeId
