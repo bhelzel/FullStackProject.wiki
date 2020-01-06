@@ -30,5 +30,7 @@
 ## Collections
 | columns | datatype | constraints|
 |---------|:---------:|----------:|
+| id | integer | null:false |
 | collection_name | string | null:false|
+| collection_id | integer |null:false, foreign_key|
 | recipe_id | integer | null:false|
