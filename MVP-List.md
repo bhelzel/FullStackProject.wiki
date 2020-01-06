@@ -1,4 +1,4 @@
-##1. Hosting on Heroku
+## 1. Hosting on Heroku
 
 ##2. New account creation, login, and demo user login:
     * User can create account and log in or out
