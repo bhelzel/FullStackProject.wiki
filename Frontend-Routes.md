@@ -6,6 +6,7 @@
   2. Collection Show: /profile/:profileId/collections/:collectionId
   3. Collection Create: /profile/:profileId/collections
   4. Collection Delete: ' /profile/:profileId/collections/:collectionId
+* Recipe Index: /recipes
 * Recipe Show: /recipes/recipeId
   
 
