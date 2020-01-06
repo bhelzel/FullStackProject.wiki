@@ -1,4 +1,4 @@
-## Users
+## Profiles Table
 | columns       | datatype         | constraints  |
 | ------------- |:-------------:| -----:|
 | id | integer | null:false, primary_key |
@@ -7,7 +7,7 @@
 | password_digest     | string      |   null:false |
 | session_token | string     |   null:false, indexed, unique |
 
-## Recipes
+## Recipes Table
 | columns       | datatype         | constraints  |
 | ------------- |:-------------:| -----:|
 | id | integer | null:false, primary_key |
@@ -19,14 +19,14 @@
 | collection_id | integer   |   foreign_key, null:false |
 | ingredients_id | integer | null:false |
 
-## Ingredients
+## Ingredients Table
 | columns | datatype | constraints|
 |---------|:---------:|----------:|
 | ingredient_name| string | null:false|
 | recipe_id | integer | null:false, foreign_key|
 
 
-## Collections
+## Collections Table
 | columns | datatype | constraints|
 |---------|:---------:|----------:|
 | id | integer | null:false |
