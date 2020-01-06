@@ -1,5 +1,4 @@
 ## Users
-
 | columns       | datatype         | constraints  |
 | ------------- |:-------------:| -----:|
 | id | integer | null:false, primary_key |
