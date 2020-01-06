@@ -12,8 +12,8 @@
 | columns       | datatype         | constraints  |
 | ------------- |:-------------:| -----:|
 | id | integer | null:false, primary_key |
-| recipe_name     | string | null:false |
-| recipe_type     | string      |   null:false |
+| name     | string | null:false |
+| food_type     | string      |   null:false |
 | recipe_region | string | null:false |
 | recipe_directions | string | null:false |
 | recipe_ingredients | textarea | null:false |
