@@ -2,30 +2,31 @@
 
 | columns       | datatype         | constraints  |
 | ------------- |:-------------:| -----:|
-| username     | string | null:false |
+| id| |integer| |null:false, primary_key, |
+| username     | string | null:false, indexed, unique |
+|email| |string| null:false|
 | password_digest     | string      |   null:false |
-| session_token | string     |   null:false |
-| session_token_idx | index | idx_users_on_session_token |
-| username_idx | index | idx_users_on_username |
+| session_token | string     |   null:false, indexed, unique |
 
 ## Recipes
 | columns       | datatype         | constraints  |
 | ------------- |:-------------:| -----:|
+| id | integer | null:false, primary_key |
 | recipe_name     | string | null:false |
 | recipe_type     | string      |   null:false |
-| recipe_description | textarea | null:false |
-| recipe_instructions | textarea | null:false |
-| region_id | integer     |   null:false |
+| recipe_directions | string | null:false |
+| recipe_ingredients | textarea | null:false |
+| collection_id | integer   |   foreign_key, null:false |
 | ingredients_id | integer | null:false |
 
 ## Ingredients
 | columns | datatype | constraints|
 |---------|:---------:|----------:|
 | ingredient_name| string | null:false|
-| recipe_id | integer | null:false|
+| recipe_id | integer | null:false, foreign_key|
 
 
-## Regions
+## Collections
 | columns | datatype | constraints|
 |---------|:---------:|----------:|
 | region_name | string | null:false|
