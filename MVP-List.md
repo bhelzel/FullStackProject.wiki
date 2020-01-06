@@ -1,6 +1,6 @@
 ## 1. Hosting on Heroku
 
-##2. New account creation, login, and demo user login:
+## 2. New account creation, login, and demo user login:
     * User can create account and log in or out
     * User can opt for a demo account
     * Cannot use collection or like features without account
