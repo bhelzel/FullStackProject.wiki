@@ -2,7 +2,7 @@
 
 | columns       | datatype         | constraints  |
 | ------------- |:-------------:| -----:|
-| id| |integer| |null:false, primary_key, |
+| id | integer| |null:false, primary_key, |
 | username     | string | null:false, indexed, unique |
 |email| |string| null:false|
 | password_digest     | string      |   null:false |
