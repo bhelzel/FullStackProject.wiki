@@ -8,6 +8,7 @@
 | session_token | string     |   null:false, indexed, unique |
    * index on `username, unique: true`
    * index on `session_token, unique: true`
+   * index on `email, unique: true`
 
 ## Recipes Table
 | columns       | datatype         | constraints  |
