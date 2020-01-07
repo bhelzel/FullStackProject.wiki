@@ -6,7 +6,8 @@
 | email | string| null:false|
 | password_digest     | string      |   null:false |
 | session_token | string     |   null:false, indexed, unique |
-   
+   * index on `username, unique: true`
+   * index on `session_token, unique: true`
 
 ## Recipes Table
 | columns       | datatype         | constraints  |
