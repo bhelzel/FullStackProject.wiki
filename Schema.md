@@ -3,7 +3,7 @@
 | ------------- |:-------------:| -----:|
 | id | integer | null:false, primary_key |
 | username     | string | null:false, indexed, unique |
-|email | string| null:false|
+| email | string| null:false|
 | password_digest     | string      |   null:false |
 | session_token | string     |   null:false, indexed, unique |
    * has_many: `collections`, `foreign_key`: `collection_id`
@@ -13,21 +13,16 @@
 | ------------- |:-------------:| -----:|
 | id | integer | null:false, primary_key |
 | name     | string | null:false |
-| food_type     | string      |   null:false |
-| recipe_region | string | null:false |
-| recipe_directions | string | null:false |
-| recipe_ingredients | textarea | null:false |
+| ingredients | textarea | null:false |
+| directions | textarea | null:false |
+| type     | string      |   null:false |
+| region | string | null:false |
+| vegan | boolean | null:false |
+| vegetarian | boolean | null: false |
+| pescetarian | boolean | null: false |
+| wine_pairing | string |  |
 | collection_id | integer   |   foreign_key, null:false |
-| ingredients_id | integer | null:false |
    * has_many: `collections`, `foreign_key`: `collection_id`
-   * has_many: `ingredients`
-
-## Ingredients Table
-| columns | datatype | constraints|
-|---------|:---------:|----------:|
-| ingredient_name| string | null:false|
-| recipe_id | integer | null:false, foreign_key|
-   * has_many: `recipes`, `foreign_key`: `recipe_id`
 
 ## Collections Table
 | columns | datatype | constraints|
